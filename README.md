@@ -1,5 +1,7 @@
 # Catálogo de Produtos
 
+> **Aplicação online:** [https://mvneves-dev.github.io/catalogo-de-produtos-com-i-a/](https://mvneves-dev.github.io/catalogo-de-produtos-com-i-a/)
+
 Painel local para organizar catálogo, estoque por variação e pedidos de uma loja, com busca determinística e simulação opcional de respostas por IA.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
